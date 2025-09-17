@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/NANI/static/css/main.36d21410.css",
+    "main.js": "/NANI/static/js/main.fb25cf50.js",
+    "static/js/453.e2da1f98.chunk.js": "/NANI/static/js/453.e2da1f98.chunk.js",
+    "index.html": "/NANI/index.html",
+    "main.36d21410.css.map": "/NANI/static/css/main.36d21410.css.map",
+    "main.fb25cf50.js.map": "/NANI/static/js/main.fb25cf50.js.map",
+    "453.e2da1f98.chunk.js.map": "/NANI/static/js/453.e2da1f98.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.36d21410.css",
+    "static/js/main.fb25cf50.js"
+  ]
+}
