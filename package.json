@@ -1,8 +1,8 @@
-"homepage": "https://silverbrowns.github.io/NANI",
 {
   "name": "frontend-app",
   "version": "0.1.0",
   "private": true,
+"homepage": "https://silverbrowns.github.io/NANI",
   "dependencies": {
     "@capacitor/cli": "^7.4.3",
     "@capacitor/core": "^7.4.3",
